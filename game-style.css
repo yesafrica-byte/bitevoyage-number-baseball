@@ -158,3 +158,32 @@
 
 
 #bv-number-baseball{max-width:1000px} #bv-number-baseball .bv-btn,#bv-number-baseball .bv-select{border-radius:999px} #bv-number-baseball .bv3-start,#bv-number-baseball a.bv3-mini{animation:bv-breathe 3s ease-in-out infinite} #bv-number-baseball .bv3-mini{border-radius:999px} #bv-number-baseball .bv3-mini-info strong,#bv-number-baseball .bv3-mini-info small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} #bv-number-baseball .bv-nb-pad{grid-template-columns:repeat(5,minmax(0,1fr));max-width:none} #bv-number-baseball .bv-nb-del{grid-column:span 2} #bv-number-baseball .bv-nb-del:last-child{grid-column:span 3} #bv-number-baseball .bv-play{scroll-margin-top:70px} #bv-number-baseball .bv-btn:disabled{opacity:.45;cursor:default} #bv-number-baseball .bv3-mini-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))} #bv-number-baseball .bv-nb-log{max-height:260px} @media(max-width:360px){#bv-number-baseball .bv-box{padding:9px} #bv-number-baseball .bv-stat{padding:5px} #bv-number-baseball .bv-stat strong{font-size:14px}} @media(prefers-reduced-motion:reduce){#bv-number-baseball .bv3-start,#bv-number-baseball a.bv3-mini{animation:none!important}}
+
+/* V4.1 premium UI */
+#bv-number-baseball .bv-btn,#bv-number-baseball a.bv3-start,#bv-number-baseball a.bv3-guide-jump{border-radius:999px;font-weight:850;min-height:44px;background:linear-gradient(180deg,#fff,#e4edfc);border:1px solid #a8bfdf;box-shadow:0 3px 0 #a8bfdf,0 5px 10px #183c7020;color:#23446a;transition:transform .15s,box-shadow .15s;}
+#bv-number-baseball .bv-btn.primary,#bv-number-baseball a.bv3-start{background:linear-gradient(180deg,#4687ff,#2052ce);color:white!important;border-color:#1642af;box-shadow:0 4px 0 #153b9b,0 7px 15px #2457cf35;animation:bv41-pulse 3s ease-in-out infinite;}
+#bv-number-baseball #bv-nb-hint{background:linear-gradient(#fff4c7,#ffdf83);border-color:#d7ad4d;color:#664600;box-shadow:0 3px 0 #c69a3c;}
+#bv-number-baseball .bv-btn:active,#bv-number-baseball a.bv3-start:active,#bv-number-baseball a.bv3-guide-jump:active{animation:none;transform:translateY(3px);box-shadow:0 1px 0 #8da6c9;}
+#bv-number-baseball .bv-btn:disabled{opacity:.5;cursor:default;animation:none;box-shadow:none;transform:none;}
+#bv-number-baseball a.bv3-mini{border-radius:999px;background:linear-gradient(#fff,#eaf2ff);border:1px solid #bfd1ed;box-shadow:0 3px 0 #b6c9e5,0 6px 12px #194b921c;animation:bv41-pulse 3.4s ease-in-out infinite;}
+#bv-number-baseball a.bv3-mini:nth-child(even){animation-delay:.7s;}
+@keyframes bv41-pulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.07)}}
+#bv-number-baseball .bv41-faq{display:grid;gap:10px;}
+#bv-number-baseball .bv41-qa{padding:13px;background:#f5f8ff;border:1px solid #dce6f6;border-radius:14px;}
+#bv-number-baseball .bv41-qa h4,#bv-number-baseball .bv41-qa p{display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;align-items:start;margin:0;font-size:14px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;}
+#bv-number-baseball .bv41-qa h4{color:#193a79;font-weight:850;margin-bottom:8px;}
+#bv-number-baseball .bv41-qa b{display:grid;place-items:center;border-radius:7px;background:#245bd2;color:white;height:26px;}
+#bv-number-baseball .bv41-qa p b{background:#e0e9f8;color:#365477;}
+#bv-number-baseball .bv41-records{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;white-space:normal;}
+#bv-number-baseball .bv41-record{background:white;border:1px solid #d6e2f4;border-radius:13px;padding:12px;min-width:0;display:flex;flex-direction:column;gap:5px;}
+#bv-number-baseball .bv41-record strong{font-size:13px;color:#2256b2;overflow-wrap:anywhere;}
+#bv-number-baseball .bv41-record em{font-style:normal;font-size:24px;font-weight:900;color:#183b72;}
+#bv-number-baseball .bv41-record small{font-size:11px;color:#536884;}
+#bv-number-baseball .bv41-panel-title{font-weight:850;margin-bottom:10px;}
+#bv-number-baseball .bv-nb-record .judge{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
+#bv-number-baseball .bv41-s,#bv-number-baseball .bv41-b,#bv-number-baseball .bv41-o{padding:3px 7px;border-radius:7px;font-weight:850;background:#e4efff;color:#1648a5;}
+#bv-number-baseball .bv41-b{background:#dcf5e8;color:#08734c;}#bv-number-baseball .bv41-o{background:#fce5e5;color:#a12c36;}
+#bv-number-baseball .bv-ad{margin:32px auto;min-height:130px;}
+@container (max-width:650px){#bv-number-baseball .bv41-records{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@container (max-width:330px){#bv-number-baseball .bv41-record{padding:8px;}#bv-number-baseball .bv-nb-record{gap:4px;padding:7px 5px;}#bv-number-baseball .bv-nb-record .digits{font-size:15px;}#bv-number-baseball .bv41-s,#bv-number-baseball .bv41-b,#bv-number-baseball .bv41-o{padding:2px 4px;font-size:11px;}}
+@media(prefers-reduced-motion:reduce){#bv-number-baseball .bv-btn,#bv-number-baseball a.bv3-start,#bv-number-baseball a.bv3-mini{animation:none!important;}}
