@@ -1,1 +1,1 @@
-V4.1: 기존 GitHub 저장소에 game-style.css, game-engine.js, index.html, sw.js를 덮어쓰고 Pages 배포 후 blogger-embed.html을 본문에 적용. 기존 썸네일과 별도 광고는 보존. 저장소와 localStorage 키 유지. 독립 앱 광고 없음. 실제 브라우저 및 광고 송출 확인 필요.
+V4.2: 기존 yesafrica-byte/bitevoyage-number-baseball main 루트에 압축 해제 파일 덮어쓰기. Pages 설정 유지. 배포 후 앱 주소에서 설치 버튼 확인. Blogger는 blogger-embed.html 또는 별도 EXTERNAL TXT로 게임 본문만 교체. 썸네일과 별도 광고 유지. FULL은 대안이며 동시에 삽입 금지. 기존 설치 앱은 종료 후 다시 열기. 브라우저가 설치 이벤트를 제공하지 않으면 수동 안내 표시. 기록 저장 키와 manifest ID 유지. 실제 기기 설치 검증 필요.
